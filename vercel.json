@@ -1,0 +1,27 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/go/order",
+      "destination": "https://108b6oxc8zhzcxc0v6iop30ldi.hop.clickbank.net",
+      "permanent": false
+    },
+    {
+      "source": "/go/order/",
+      "destination": "https://108b6oxc8zhzcxc0v6iop30ldi.hop.clickbank.net",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(assets|images)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}
